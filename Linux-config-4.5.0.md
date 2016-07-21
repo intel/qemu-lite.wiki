@@ -1,3 +1,4 @@
+`
 #
 # Automatically generated file; DO NOT EDIT.
 # Linux/x86 4.5.0 Kernel Configuration
@@ -2298,3 +2299,4 @@ CONFIG_OID_REGISTRY=y
 CONFIG_ARCH_HAS_SG_CHAIN=y
 CONFIG_ARCH_HAS_PMEM_API=y
 CONFIG_ARCH_HAS_MMIO_FLUSH=y
+`
